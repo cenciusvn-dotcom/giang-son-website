@@ -1,0 +1,109 @@
+{
+  "facebook": "https://www.facebook.com/profile.php?id=61597168362340",
+  "trailer": {
+    "src": "assets/trailer.mp4",
+    "poster": "assets/bat-quoc.webp",
+    "title": "Từ sân đình, nuôi chí lớn."
+  },
+  "gallery": [
+    {
+      "id": "phu",
+      "src": "assets/phu.webp",
+      "title": "Phủ Long Vân",
+      "category": "ui",
+      "note": "Mockup mỹ thuật · Màn Phủ"
+    },
+    {
+      "id": "doi-hinh",
+      "src": "assets/doi-hinh.webp",
+      "title": "Bày binh bố trận",
+      "category": "ui",
+      "note": "Mockup mỹ thuật · Đội hình"
+    },
+    {
+      "id": "combat",
+      "src": "assets/combat.webp",
+      "title": "Giao đấu 5 đấu 5",
+      "category": "combat",
+      "note": "Hình ảnh từ engine thử nghiệm"
+    },
+    {
+      "id": "cho",
+      "src": "assets/cho.webp",
+      "title": "Tìm người có tài",
+      "category": "ui",
+      "note": "Mockup mỹ thuật · Chợ chiêu mộ"
+    },
+    {
+      "id": "hoi-lang",
+      "src": "assets/hoi-lang.webp",
+      "title": "Trống làng gọi bạn",
+      "category": "art",
+      "note": "Tranh mở đầu · Hội võ quê nhà"
+    },
+    {
+      "id": "bat-quoc",
+      "src": "assets/bat-quoc.webp",
+      "title": "Tinh thần thượng võ",
+      "category": "art",
+      "note": "Tranh mở đầu · Thế giới Giang Sơn"
+    },
+    {
+      "id": "loading-goc",
+      "src": "assets/loading-goc.webp",
+      "title": "Giang Sơn · Võ phủ Đại Việt",
+      "category": "art",
+      "note": "Ảnh loading gốc được chọn"
+    },
+    {
+      "id": "loading-vo-phu",
+      "src": "assets/loading-vo-phu.webp",
+      "title": "Võ phủ dưới chân núi",
+      "category": "art",
+      "note": "Mỹ thuật loading hiện có"
+    },
+    {
+      "id": "hoi-vo",
+      "src": "assets/hoi-vo.webp",
+      "title": "Hẹn ngày hội võ",
+      "category": "art",
+      "note": "Tranh giải đấu từ bộ game"
+    },
+    {
+      "id": "loi-dai",
+      "src": "assets/loi-dai.webp",
+      "title": "Lôi đài quê nhà",
+      "category": "art",
+      "note": "Tranh lôi đài từ bộ game"
+    }
+  ],
+  "news": [
+    {
+      "id": "mo-dau",
+      "date": "2026-12-10",
+      "tag": "Hình ảnh & câu chuyện",
+      "title": "Một lời chào từ sân đình Đại Việt",
+      "image": "assets/hoi-lang.webp",
+      "excerpt": "Tiếng trống, mái đình, gốc đa. Hành trình Giang Sơn bắt đầu từ những hình ảnh thân quen ấy.",
+      "body": "Phần mở đầu của Giang Sơn đưa người chơi trở về không khí hội võ quê nhà: sân đình, ao sen, bóng đa và những con người cùng chung lời hẹn.\n\nBốn bức tranh nối nhau qua câu chuyện hội làng, luyện võ, lên đường và tinh thần thượng võ. Tám câu thơ dẫn nhịp cho hành trình từ mái phủ nhỏ đến khát vọng rạng danh quê hương.\n\nĐây là một phần trong bản đang phát triển. Hình ảnh và cách kể sẽ tiếp tục được hoàn thiện."
+    },
+    {
+      "id": "trailer-v2",
+      "date": "2026-12-10",
+      "tag": "Trailer",
+      "title": "50 giây ghé thăm thế giới Giang Sơn",
+      "image": "assets/luyen-vo.webp",
+      "excerpt": "Từ không gian võ phủ đến trận giao đấu 5v5, một cái nhìn đầu tiên về hành trình đang được xây dựng.",
+      "body": "Trailer giới thiệu mới tập hợp tranh mở đầu, mockup mỹ thuật giao diện và một đoạn combat liên tục từ engine 5v5.\n\nBạn có thể xem trailer trong mục Trailer & hình ảnh trên trang này. Các cảnh quản lý thể hiện định hướng mỹ thuật; phần giao đấu được ghi lại từ bản thử engine.\n\nGiang Sơn vẫn đang trong quá trình phát triển. Trailer giới thiệu tinh thần và hướng đi của dự án, chưa phải thông báo phát hành."
+    },
+    {
+      "id": "demo",
+      "date": "2026-12-10",
+      "tag": "Phát triển",
+      "title": "Tập trung vào một hành trình trong nước",
+      "image": "assets/doi-hinh.webp",
+      "excerpt": "Bản demo đặt trọng tâm vào quản lý võ phủ, đội hình 5v5 và mục tiêu vươn lên Hạng 1.",
+      "body": "Phạm vi demo hiện tại tập trung vào hành trình trong nước với các trận giao đấu 5v5. Người chơi tìm người, xây dựng đội hình và phát triển võ phủ qua từng mùa, hướng đến mục tiêu thăng lên Hạng 1.\n\nHành trình Bát Quốc là định hướng dài hạn của thế giới Giang Sơn. Phần này cùng các trận 7v7 chưa thuộc phạm vi demo.\n\nNhật ký phát triển sẽ tiếp tục ghi lại những bước tiến của dự án, từ lối chơi đến hình ảnh và trải nghiệm."
+    }
+  ]
+}

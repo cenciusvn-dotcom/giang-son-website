@@ -1,0 +1,482 @@
+[
+  {
+    "id": "nongbinh",
+    "name": "Nông Binh",
+    "role": "Liều mạng",
+    "type": "Cận chiến",
+    "description": "Người làng vác cuốc lên sới. Càng gần ngã, càng nguy hiểm.",
+    "image": "assets/characters/nongbinh.webp",
+    "cast": "assets/characters/nongbinh-cast.webp",
+    "still": "assets/characters/nongbinh-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Hăng Máu",
+        "summary": "Mất máu giúp tăng tốc đánh.",
+        "icon": "assets/characters/nongbinh-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Bổ Cuốc",
+        "summary": "Bổ cuốc vào mục tiêu; mạnh hơn khi dưới nửa máu.",
+        "icon": "assets/characters/nongbinh-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Liều Mạng",
+        "summary": "Tạm không thể ngã, đánh nhanh và hút máu.",
+        "icon": "assets/characters/nongbinh-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "khienmay",
+    "name": "Lính Khiên Mây",
+    "role": "Tường chắn tên",
+    "type": "Đỡ đòn",
+    "description": "Một tấm khiên mây, một chỗ dựa cho những người phía sau.",
+    "image": "assets/characters/khienmay.webp",
+    "cast": "assets/characters/khienmay-cast.webp",
+    "still": "assets/characters/khienmay-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Che Tên",
+        "summary": "Chặn tên, đạn và bùa thường bay qua người.",
+        "icon": "assets/characters/khienmay-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Dựng Khiên",
+        "summary": "Dựng khiên, giảm sát thương và mở rộng vùng che chắn.",
+        "icon": "assets/characters/khienmay-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Khiên Trận",
+        "summary": "Tạo khiên, gây choáng và khiêu khích địch xung quanh.",
+        "icon": "assets/characters/khienmay-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "cungthu",
+    "name": "Cung Thủ",
+    "role": "Chỉ điểm",
+    "type": "Tầm xa",
+    "description": "Một mũi tên chỉ đích, cả đội cùng xoay chuyển thế trận.",
+    "image": "assets/characters/cungthu.webp",
+    "cast": "assets/characters/cungthu-cast.webp",
+    "still": "assets/characters/cungthu-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Tỉa Kẻ Yếu",
+        "summary": "Ưu tiên kẻ ít máu trong tầm; tăng sát thương khi đích yếu.",
+        "icon": "assets/characters/cungthu-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Tên Chỉ Điểm",
+        "summary": "Đánh dấu mục tiêu để đồng đội trong tầm cùng dồn đánh.",
+        "icon": "assets/characters/cungthu-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Mưa Tên",
+        "summary": "Mưa hỏa tiễn gây cháy, làm chậm; trừng phạt đích có dấu.",
+        "icon": "assets/characters/cungthu-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "phuthuyen",
+    "name": "Phu Chèo Thuyền",
+    "role": "Dọn đường",
+    "type": "Cận chiến",
+    "description": "Người lớn lên trên sông, giữ hàng sau như giữ mạn thuyền.",
+    "image": "assets/characters/phuthuyen.webp",
+    "cast": "assets/characters/phuthuyen-cast.webp",
+    "still": "assets/characters/phuthuyen-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Giữ Mạn",
+        "summary": "Ưu tiên bảo vệ hàng sau trước địch áp sát.",
+        "icon": "assets/characters/phuthuyen-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Chèo Hất",
+        "summary": "Quét chèo và đẩy mục tiêu lùi xa.",
+        "icon": "assets/characters/phuthuyen-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Sóng Bạc Đầu",
+        "summary": "Sóng cuốn dọc làn, đẩy lùi và làm chậm đối thủ.",
+        "icon": "assets/characters/phuthuyen-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "giaodai",
+    "name": "Lính Giáo Dài",
+    "role": "Chặn xung phong",
+    "type": "Cận chiến",
+    "description": "Giữ khoảng cách bằng mũi giáo; đón đầu những bước xung phong.",
+    "image": "assets/characters/giaodai.webp",
+    "cast": "assets/characters/giaodai-cast.webp",
+    "still": "assets/characters/giaodai-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Giáo Chờ",
+        "summary": "Đâm đón kẻ lao vào tầm giáo và làm khựng bước.",
+        "icon": "assets/characters/giaodai-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Đâm Thương",
+        "summary": "Đâm xa, xuyên người đứng phía sau trên cùng làn.",
+        "icon": "assets/characters/giaodai-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Rừng Giáo",
+        "summary": "Dựng hàng giáo, phá giáp và chặn đường cận chiến.",
+        "icon": "assets/characters/giaodai-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "lienchau",
+    "name": "Nỏ Liên Châu",
+    "role": "Ghim chân",
+    "type": "Tầm xa",
+    "description": "Dồn từng loạt tên, ghim chân đối thủ trong tầm ngắm.",
+    "image": "assets/characters/lienchau.webp",
+    "cast": "assets/characters/lienchau-cast.webp",
+    "still": "assets/characters/lienchau-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Liên Châu",
+        "summary": "Bắn ba mũi mỗi lượt, tích dấu ghim.",
+        "icon": "assets/characters/lienchau-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Loạt Ghim",
+        "summary": "Dồn loạt tên vào một địch, tích ghim đến ngưỡng choáng.",
+        "icon": "assets/characters/lienchau-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Liên Châu Tiễn",
+        "summary": "Xả tên liên tục, chia mũi cho các đích trong tầm.",
+        "icon": "assets/characters/lienchau-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "nguoinhai",
+    "name": "Lính Người Nhái",
+    "role": "Tách solo",
+    "type": "Cận chiến",
+    "description": "Từ làn nước vọt lên, kéo chủ lực đối phương vào một cuộc tay đôi.",
+    "image": "assets/characters/nguoinhai.webp",
+    "cast": "assets/characters/nguoinhai-cast.webp",
+    "still": "assets/characters/nguoinhai-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Lặn",
+        "summary": "Lặn vào hàng sau đối phương; đòn đánh bỏ qua giáp.",
+        "icon": "assets/characters/nguoinhai-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Dao Cắt Gân",
+        "summary": "Cắt gân, làm chậm và suy yếu mục tiêu.",
+        "icon": "assets/characters/nguoinhai-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Kéo Xuống Nước",
+        "summary": "Kéo một địch vào vũng solo, cô lập cuộc đấu tay đôi.",
+        "icon": "assets/characters/nguoinhai-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "songkiem",
+    "name": "Nữ Tướng Song Kiếm",
+    "role": "Dọn sân",
+    "type": "Cận chiến",
+    "description": "Song kiếm tung hoành; hạ một người, truy sát người kế tiếp.",
+    "image": "assets/characters/songkiem.webp",
+    "cast": "assets/characters/songkiem-cast.webp",
+    "still": "assets/characters/songkiem-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Truy Sát",
+        "summary": "Hạ địch để lao sang mục tiêu kế và hồi chủ động.",
+        "icon": "assets/characters/songkiem-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Kiếm Lốc",
+        "summary": "Hai nhát chém chéo trúng mục tiêu và kẻ đứng kề.",
+        "icon": "assets/characters/songkiem-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Song Kiếm Loạn Vũ",
+        "summary": "Chém liên hoàn, kết liễu đích ít máu và nối chiêu khi hạ người.",
+        "icon": "assets/characters/songkiem-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "trongtran",
+    "name": "Lính Trống Trận",
+    "role": "Giữ nhịp",
+    "type": "Hỗ trợ",
+    "description": "Tiếng trống giữ nhịp cho cả đội, tiếp nộ và thúc quân.",
+    "image": "assets/characters/trongtran.webp",
+    "cast": "assets/characters/trongtran-cast.webp",
+    "still": "assets/characters/trongtran-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Nhịp Trống",
+        "summary": "Nhịp trống tăng tốc đánh cho đồng đội quanh mình.",
+        "icon": "assets/characters/trongtran-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Trống Dồn",
+        "summary": "Tiếp nộ cho đồng đội trong vùng, che người ít máu nhất.",
+        "icon": "assets/characters/trongtran-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Trống Đồng Thúc Quân",
+        "summary": "Tiếp nộ và thúc tốc đánh cho cả đội.",
+        "icon": "assets/characters/trongtran-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "thaythuoc",
+    "name": "Thầy Thuốc Nam",
+    "role": "Cứu thương",
+    "type": "Thầy thuốc",
+    "description": "Gói thuốc, lá nam; giữ đồng đội đứng vững qua trận dài.",
+    "image": "assets/characters/thaythuoc.webp",
+    "cast": "assets/characters/thaythuoc-cast.webp",
+    "still": "assets/characters/thaythuoc-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Chữa Thương",
+        "summary": "Đòn thường chữa đồng đội ít máu nhất khi cần.",
+        "icon": "assets/characters/thaythuoc-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Cao Dán",
+        "summary": "Hồi máu theo thời gian và gỡ trạng thái xấu.",
+        "icon": "assets/characters/thaythuoc-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Hồi Xuân",
+        "summary": "Hồi máu tức thời cho cả đội, rồi tiếp tục hồi theo thời gian.",
+        "icon": "assets/characters/thaythuoc-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "codong",
+    "name": "Cô Đồng",
+    "role": "Gọi người ngã",
+    "type": "Thầy phép",
+    "description": "Lá bùa nối cõi âm dương, gọi bóng người đã ngã trở lại sới.",
+    "image": "assets/characters/codong.webp",
+    "cast": "assets/characters/codong-cast.webp",
+    "still": "assets/characters/codong-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Bùa Phép",
+        "summary": "Lá bùa gây sát thương phép.",
+        "icon": "assets/characters/codong-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Bùa Trói",
+        "summary": "Làm yếu và chậm địch có đòn đánh cao nhất.",
+        "icon": "assets/characters/codong-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Gọi Hồn",
+        "summary": "Gọi bóng hồn đồng đội đã ngã chiến đấu trong thời gian ngắn.",
+        "icon": "assets/characters/codong-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "tangnhan",
+    "name": "Tăng Nhân",
+    "role": "Đỡ gạt, hất tung",
+    "type": "Cận chiến",
+    "description": "Côn gỗ áo nâu; gạt đòn, chế ngự và hất tung đối thủ.",
+    "image": "assets/characters/tangnhan.webp",
+    "cast": "assets/characters/tangnhan-cast.webp",
+    "still": "assets/characters/tangnhan-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Định Tâm",
+        "summary": "Đỡ trọn đòn cận chiến rồi phản công theo nhịp.",
+        "icon": "assets/characters/tangnhan-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Côn Hất",
+        "summary": "Hất mục tiêu tung lên bằng đầu côn.",
+        "icon": "assets/characters/tangnhan-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Côn Lốc",
+        "summary": "Xoay côn tiến dọc làn, hất địch và chặn tên đạn.",
+        "icon": "assets/characters/tangnhan-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "hoaho",
+    "name": "Lính Hỏa Hổ",
+    "role": "Vùng cấm",
+    "type": "Hỏa lực",
+    "description": "Lửa trải thành vùng cấm, buộc đối thủ chọn đường đi.",
+    "image": "assets/characters/hoaho.webp",
+    "cast": "assets/characters/hoaho-cast.webp",
+    "still": "assets/characters/hoaho-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Phun Lửa",
+        "summary": "Phun lửa nón ngắn và để lại vùng lửa.",
+        "icon": "assets/characters/hoaho-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Bình Dầu Rái",
+        "summary": "Ném dầu tạo vùng cháy trên đường đối thủ.",
+        "icon": "assets/characters/hoaho-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Hỏa Hổ Gầm",
+        "summary": "Quét luồng lửa, để lại dải cháy dài phía trước.",
+        "icon": "assets/characters/hoaho-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "dovat",
+    "name": "Đô Vật",
+    "role": "Khóa một người",
+    "type": "Đỡ đòn",
+    "description": "Thế trụ vững như gốc đa; ôm khóa người nguy hiểm nhất.",
+    "image": "assets/characters/dovat.webp",
+    "cast": "assets/characters/dovat-cast.webp",
+    "still": "assets/characters/dovat-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Thế Trụ",
+        "summary": "Kháng choáng, đẩy lùi và hất tung.",
+        "icon": "assets/characters/dovat-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Bắt Bò",
+        "summary": "Ôm chân, quật ngã và đẩy đối thủ lùi xa.",
+        "icon": "assets/characters/dovat-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Ôm Vật Đầu Sới",
+        "summary": "Khóa địch mạnh nhất, gây sát thương rồi quật xuống chấn sới.",
+        "icon": "assets/characters/dovat-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "thanco",
+    "name": "Thần Cơ Sang",
+    "role": "Pháo phá cụm",
+    "type": "Hỏa lực",
+    "description": "Một phát pháo báo trước, một vùng nổ xoay chuyển cục diện.",
+    "image": "assets/characters/thanco.webp",
+    "cast": "assets/characters/thanco-cast.webp",
+    "still": "assets/characters/thanco-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Đại Pháo",
+        "summary": "Pháo vòng cầu nổ theo vùng, xuyên giáp.",
+        "icon": "assets/characters/thanco-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Đạn Phá Giáp",
+        "summary": "Bắn vào cụm địch, phá giáp và phá khiên.",
+        "icon": "assets/characters/thanco-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Thần Hỏa Giáng",
+        "summary": "Báo trước vùng ngắm rồi giáng pháo lớn, gây cháy và choáng.",
+        "icon": "assets/characters/thanco-ultimate.webp"
+      }
+    ]
+  },
+  {
+    "id": "thanhdong",
+    "name": "Thầy Địa Lý",
+    "role": "Ban lộc cho chủ lực",
+    "type": "Thầy phép",
+    "description": "Đọc long mạch, gieo quẻ lành, tiếp sức cho người gánh đội.",
+    "image": "assets/characters/thanhdong.webp",
+    "cast": "assets/characters/thanhdong-cast.webp",
+    "still": "assets/characters/thanhdong-still.webp",
+    "skills": [
+      {
+        "kind": "Nội tại",
+        "name": "Quẻ Nảy",
+        "summary": "Quẻ phép nảy sang một mục tiêu thứ hai.",
+        "icon": "assets/characters/thanhdong-passive.webp"
+      },
+      {
+        "kind": "Chủ động",
+        "name": "Chỉ Long Mạch",
+        "summary": "Ban lộc tăng đòn và tiếp nộ cho chủ lực.",
+        "icon": "assets/characters/thanhdong-active.webp"
+      },
+      {
+        "kind": "Tuyệt chiêu",
+        "name": "Bát Quái Trận Đồ",
+        "summary": "Ba quẻ lần lượt đánh địch, hồi đội và tiếp nộ người có lộc.",
+        "icon": "assets/characters/thanhdong-ultimate.webp"
+      }
+    ]
+  }
+]
