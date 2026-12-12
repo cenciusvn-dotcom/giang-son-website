@@ -6,7 +6,7 @@
  <meta name="description" content="Gầy dựng võ phủ, quy tụ anh tài. Khám phá Giang Sơn: game indie quản lý và chiến thuật 5v5 mang cảm hứng Đại Việt.">
  <meta name="theme-color" content="#163d33"><meta property="og:title" content="Giang Sơn — Võ phủ Đại Việt"><meta property="og:description" content="Từ sân đình, nuôi chí lớn. Game indie Việt về quản lý võ phủ và chiến thuật đội hình."><meta property="og:type" content="website"><meta property="og:image" content="https://cenciusvn-dotcom.github.io/giang-son-website/assets/hero-v3.webp">
  <link rel="icon" href="assets/favicon-crest-red-v5.png"><link rel="preload" href="assets/NotoSerif-var.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/hero-v3.webp" as="image">
- <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=5"><script defer src="app.js?v=5"></script><script defer src="characters.js?v=3"></script>
+ <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=6"><script defer src="app.js?v=6"></script><script defer src="characters.js?v=3"></script>
 <link rel="canonical" href="https://cenciusvn-dotcom.github.io/giang-son-website/"><meta property="og:url" content="https://cenciusvn-dotcom.github.io/giang-son-website/">
 </head>
 <body class="portal">
@@ -16,7 +16,13 @@
  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
  <nav id="nav" aria-label="Điều hướng chính"><a href="#thu-vien">Trailer</a><a href="#nhan-vat">Đấu sĩ</a><a href="#cot-truyen">Cốt truyện</a><a href="#loi-choi">Lối chơi</a><a href="#lo-trinh">Lộ trình</a><a href="#tin-tuc">Tin phát triển</a><a href="#nguoi-lam-game">Người làm game</a></nav>
  <a class="header-cta" href="#cong-dong">Đồng hành</a>
+ <button id="music-toggle" type="button" aria-label="Nhạc nền" aria-pressed="false" title="Bật nhạc nền · Máu và nước mắt — MyoMouse">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+   <path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="silent" d="m16 10 5 5m0-5-5 5"/>
+  </svg>
+ </button>
 </header>
+<audio id="site-music" src="assets/nhac-phu.mp3" loop preload="none"></audio>
 <main>
 <section class="hero portal-hero" id="dau-trang" aria-labelledby="hero-title">
  <img class="portal-hero-art" src="assets/hero-v3.webp" alt="Cổng làng Đại Việt dưới bóng đa, bên ao sen và núi xanh" fetchpriority="high" width="1672" height="941">

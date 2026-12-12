@@ -40,3 +40,10 @@
 @media(max-width:660px){.road-layout{grid-template-columns:1fr;margin-top:28px}}
 @media(min-width:1001px) and (max-width:1240px){.portal .header nav{gap:12px}.portal .header nav a{font-size:.78rem}}
 @media(max-width:1000px){.portal .header nav.open{max-height:calc(100dvh - 66px);overflow:auto}}
+
+#music-toggle{display:grid;place-items:center;flex:none;width:40px;height:40px;border:1px solid #9a895d;border-radius:50%;background:transparent;color:#f1e4bc;padding:0}
+#music-toggle:hover,#music-toggle[aria-pressed=true]{background:#a68c4b30;color:#ffe3a4}
+#music-toggle[aria-pressed=true] .silent,#music-toggle[aria-pressed=false] .waves{display:none}
+@media(max-width:1160px){.portal .header-cta{display:none}}
+@media(max-width:1000px){.portal .menu-toggle{margin-left:auto}.portal .header{gap:10px}}
+@media(max-width:360px){.portal .header{gap:6px;padding:0 8px}.portal .menu-toggle{padding:6px 8px}.portal .brand>span{font-size:.95rem}}

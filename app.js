@@ -38,3 +38,46 @@ $('#play-turn').addEventListener('click', () => {
   $('#turn-video').play().catch(() => $('#turn-video').focus());
 });
 $('#turn-dialog').addEventListener('close', () => $('#turn-video').pause());
+
+const music = $('#site-music');
+const musicButton = $('#music-toggle');
+music.volume = 0.6;
+let musicEnabled = false;
+let waitingForGesture = true;
+try { waitingForGesture = localStorage.getItem('gs-music') !== 'off'; } catch {}
+function syncMusic() {
+  musicButton.setAttribute('aria-pressed', String(musicEnabled));
+  musicButton.title = (musicEnabled ? 'Tắt' : 'Bật') + ' nhạc nền · Máu và nước mắt — MyoMouse';
+  if (!musicEnabled || document.hidden || [...trailers].some(v => !v.paused && !v.ended)) {
+    music.pause();
+  } else if (music.paused) {
+    music.play().catch(error => {
+      if (error.name === 'AbortError' || !music.paused) return;
+      musicEnabled = false;
+      waitingForGesture = error.name === 'NotAllowedError';
+      syncMusic();
+    });
+  }
+}
+musicButton.addEventListener('click', () => {
+  waitingForGesture = false;
+  musicEnabled = !musicEnabled;
+  try { localStorage.setItem('gs-music', musicEnabled ? 'on' : 'off'); } catch {}
+  syncMusic();
+});
+function startMusic(event) {
+  if (!waitingForGesture || !event.isTrusted || musicButton.contains(event.target)) return;
+  waitingForGesture = false;
+  musicEnabled = true;
+  syncMusic();
+}
+document.addEventListener('click', startMusic);
+document.addEventListener('keydown', event => {
+  if (event.key === 'Enter' || event.key === ' ') startMusic(event);
+});
+for (const video of trailers) {
+  for (const type of ['play', 'pause', 'ended']) video.addEventListener(type, syncMusic);
+}
+document.addEventListener('visibilitychange', syncMusic);
+window.addEventListener('pagehide', () => music.pause());
+window.addEventListener('pageshow', syncMusic);
