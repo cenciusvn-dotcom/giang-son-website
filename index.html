@@ -6,7 +6,7 @@
  <meta name="description" content="Gầy dựng võ phủ, quy tụ anh tài. Khám phá Giang Sơn: game indie quản lý và chiến thuật 5v5 mang cảm hứng Đại Việt.">
  <meta name="theme-color" content="#163d33"><meta property="og:title" content="Giang Sơn — Võ phủ Đại Việt"><meta property="og:description" content="Từ sân đình, nuôi chí lớn. Game indie Việt về quản lý võ phủ và chiến thuật đội hình."><meta property="og:type" content="website"><meta property="og:image" content="https://cenciusvn-dotcom.github.io/giang-son-website/assets/hero-v3.webp">
  <link rel="icon" href="assets/favicon-crest-red-v5.png"><link rel="preload" href="assets/NotoSerif-var.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/hero-v3.webp" as="image">
- <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=3"><script defer src="app.js?v=3"></script><script defer src="characters.js?v=3"></script>
+ <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=4"><script defer src="app.js?v=4"></script><script defer src="characters.js?v=3"></script>
 <link rel="canonical" href="https://cenciusvn-dotcom.github.io/giang-son-website/"><meta property="og:url" content="https://cenciusvn-dotcom.github.io/giang-son-website/">
 </head>
 <body class="portal">
@@ -14,7 +14,7 @@
 <header class="header">
  <a class="brand" href="#dau-trang" aria-label="Giang Sơn, trang chủ"><img src="assets/crest-green.webp" alt="" width="40" height="44"><span>GIANG SƠN<small>VÕ PHỦ ĐẠI VIỆT</small></span></a>
  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
- <nav id="nav" aria-label="Điều hướng chính"><a href="#thu-vien">Trailer</a><a href="#nhan-vat">Đấu sĩ</a><a href="#cot-truyen">Cốt truyện</a><a href="#loi-choi">Lối chơi</a><a href="#tin-tuc">Tin phát triển</a><a href="#nguoi-lam-game">Người làm game</a></nav>
+ <nav id="nav" aria-label="Điều hướng chính"><a href="#thu-vien">Trailer</a><a href="#nhan-vat">Đấu sĩ</a><a href="#cot-truyen">Cốt truyện</a><a href="#loi-choi">Lối chơi</a><a href="#lo-trinh">Lộ trình</a><a href="#tin-tuc">Tin phát triển</a><a href="#nguoi-lam-game">Người làm game</a></nav>
  <a class="header-cta" href="#cong-dong">Đồng hành</a>
 </header>
 <main>
@@ -67,13 +67,29 @@
   <article class="chapter"><div class="chapter-image"><img src="assets/luyen-vo.webp" loading="lazy" alt="Môn sinh Long Vân cùng luyện võ"><span>DỰNG PHỦ</span></div><div class="chapter-copy"><h3>Góp tài, chung sức, một lòng.</h3><p>Làm chủ phủ Long Vân, tìm người có nghề và cùng họ trưởng thành. Qua từng mùa, mái phủ lưu giữ câu chuyện của cả một thế hệ.</p></div></article>
   <article class="chapter"><div class="chapter-image"><img src="assets/len-duong.webp" loading="lazy" alt="Đoàn võ sĩ lên đường dự hội"><span>LÊN ĐƯỜNG</span></div><div class="chapter-copy"><h3>Mang theo khí phách non sông.</h3><p>Từ hội võ quê nhà, câu chuyện hướng đến Bát Quốc. Danh dự quê hương và sự kính trọng đối thủ cùng theo từng bước chân.</p></div></article>
  </div>
- <div class="story-verse"><span class="verse-seal">NGHĨA</span><p>“Kính người, giữ nghĩa xưa nay,<br>Rạng danh đất Việt, chung tay giữ gìn.”</p><small>Thế giới hư cấu lấy cảm hứng văn hóa Việt.<br>Bát Quốc là định hướng dài hạn, chưa thuộc demo.</small></div></div>
+ <div class="story-verse"><span class="verse-seal">NGHĨA</span><p>“Kính người, giữ nghĩa xưa nay,<br>Rạng danh đất Việt, chung tay giữ gìn.”</p><small>Thế giới hư cấu lấy cảm hứng văn hóa Việt.<br>Bát Quốc chưa có trong bản demo hiện tại.</small></div></div>
 </section>
 <section class="section gameplay portal-gameplay" id="loi-choi">
  <div class="section-head"><div><p class="eyebrow">DỤNG NHÂN · BỐ TRẬN · TRUYỀN NGHỀ</p><h2>Mỗi quyết định, một thế cờ.</h2></div><p>Thắng một trận là niềm vui.<br>Gầy dựng một thế hệ là cả hành trình.</p></div>
  <div class="game-tabs" role="tablist" aria-label="Khám phá lối chơi"><button role="tab" id="tab-phu" aria-controls="game-panel" aria-selected="true" data-game="phu">Gầy dựng võ phủ</button><button role="tab" id="tab-doi" aria-controls="game-panel" aria-selected="false" tabindex="-1" data-game="doi-hinh">Bày binh bố trận</button><button role="tab" id="tab-cho" aria-controls="game-panel" aria-selected="false" tabindex="-1" data-game="cho">Quy tụ anh tài</button></div>
  <div class="game-panel" id="game-panel" role="tabpanel" aria-labelledby="tab-phu"><div class="game-image"><img id="game-img" src="assets/phu.webp" alt="Mockup mỹ thuật màn Phủ" loading="lazy"><span>MỸ THUẬT GIAO DIỆN · ĐANG PHÁT TRIỂN</span></div><div class="game-copy"><span class="eyebrow" id="game-label">MỘT NƠI ĐỂ TRỞ VỀ</span><h3 id="game-title">Dựng nền móng.<br>Nuôi chí đường dài.</h3><p id="game-text">Cân đối ngân khố, chăm lo đấu sĩ và phát triển cơ sở. Mái phủ lớn lên cùng những người đã chọn ở lại với bạn.</p><a class="text-link" href="#thu-vien">Xem hình ảnh</a></div></div>
  <p class="scope-note">Demo tập trung vào hành trình trong nước, giao đấu 5v5 và mục tiêu thăng lên Hạng 1.</p>
+</section>
+<section class="roadmap" id="lo-trinh" aria-labelledby="road-title">
+ <div class="section">
+  <div class="ornament-heading"><p class="eyebrow">DỰ KIẾN · QUÝ I NĂM 2027</p><h2 id="road-title">Lộ trình phát triển</h2></div>
+  <div class="road-layout">
+   <ol>
+    <li><time datetime="2027-01">Tháng 1</time><h3>Mở Early Access</h3><p>Trở thành chủ phủ tại Đại Việt, chiêu mộ đấu sĩ và chọn năm gương mặt đầu tiên bước lên sới.</p></li>
+    <li><time datetime="2027-02">Tháng 2</time><h3>Đấu Trí theo lượt và chiến dịch cốt truyện</h3><p>Trong Đấu Trí, bạn chọn chiêu và mục tiêu cho từng đấu sĩ trước khi lượt đấu bắt đầu. Chiến dịch cốt truyện sẽ đưa bạn từ hội làng quê nhà đến ngày lập phủ Long Vân.</p></li>
+    <li><time datetime="2027-03">Tháng 3</time><h3>Hội võ Bát Quốc</h3><p>Mở toàn bộ nội dung của 7 quốc gia còn lại. Cùng các đấu sĩ Đại Việt bước ra võ đài Bát Quốc.</p></li>
+   </ol>
+   <figure>
+    <video id="turn-video" controls playsinline preload="none" src="assets/dau-tri-15s.mp4" poster="assets/dau-tri.jpg" aria-label="Trailer Đấu Trí theo lượt, 15 giây"></video>
+    <figcaption>Đấu Trí 5v5 <span>Trailer lối chơi theo lượt · 15 giây</span></figcaption>
+   </figure>
+  </div>
+ </div>
 </section>
 <section class="portal-news" id="tin-tuc"><div class="section"><div class="section-head"><div><p class="eyebrow">NHẬT KÝ LÀM GAME</p><h2>Giang Sơn đang lớn lên.</h2></div><p>Những bước nhỏ, những lần làm lại<br>và câu chuyện phía sau màn hình.</p></div><div class="news-grid" id="news"></div></div></section>
 <section class="founder-section" id="nguoi-lam-game"><div class="section founder-layout"><aside class="letter-side"><img src="assets/crest-green.webp" alt="" width="90" height="100"><p>GỬI ANH EM<br>YÊU GAME VIỆT</p><div class="letter-mark" aria-hidden="true">TÂM<br>HUYẾT</div><span>Một người.<br>Một hành trình.</span></aside><article class="founder-letter"><p class="eyebrow">LỜI NGỎ TỪ NGƯỜI LÀM GIANG SƠN</p><h2>Bây giờ không làm game<br>thì đợi đến bao giờ</h2><p>Tôi không biết vẽ, cũng không biết lập trình. Nhưng tôi vẫn muốn làm một tựa game Việt, nên tôi tận dụng AI để từng bước biến ý tưởng thành Giang Sơn.</p><p>Hằng ngày, tôi chạy Grab kiếm tiền. Về nhà lại mày mò làm game, tự học và thử từng chút một. Có đói, có chật vật, tôi vẫn không tiếc thời gian và công sức cho giấc mơ này.</p><p>Mong anh em ủng hộ Giang Sơn. Một lượt theo dõi, một lời góp ý hay một lần chia sẻ cũng là động lực để tôi tiếp tục làm game.</p><p class="letter-signature">Người làm Giang Sơn</p><a class="portal-btn portal-btn-jade founder-facebook" href="https://www.facebook.com/profile.php?id=61597168362340" target="_blank" rel="noopener noreferrer">Đồng hành trên Facebook</a></article></div></section>

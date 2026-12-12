@@ -18,3 +18,8 @@ function renderNews(){const root=$('#news');root.replaceChildren();for(const x o
 for(const b of document.querySelectorAll('[data-filter]'))b.addEventListener('click',()=>{activeFilter=b.dataset.filter;for(const t of document.querySelectorAll('[data-filter]'))t.setAttribute('aria-pressed',String(t===b));renderGallery();});
 $('#hero-trailer').addEventListener('click',()=>{const v=$('#main-video');v.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});v.play().catch(()=>v.focus());});
 fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('content');return r.json();}).then(c=>{content=c;$('#main-video').src=safeURL(c.trailer.src);$('#main-video').poster=safeURL(c.trailer.poster);$('#trailer-title').textContent=c.trailer.title;renderGallery();renderNews();const slot=$('#facebook-slot');if(c.facebook&&/^https:\/\/(www\.)?(facebook\.com|fb\.com)\//i.test(c.facebook)){const a=node('a','btn red','Theo dõi trên Facebook');a.href=c.facebook;a.target='_blank';a.rel='noopener noreferrer';slot.append(a);}else{const p=node('span','facebook-pending','Facebook');p.append(node('small','','Sắp cập nhật'));slot.append(p);}}).catch(()=>{for(const id of ['#gallery','#news'])$(id).append(node('p','empty-state','Chưa tải được nội dung. Vui lòng tải lại trang.'));});
+
+const trailers = document.querySelectorAll('#main-video, #turn-video');
+trailers.forEach(video => video.addEventListener('play', () => {
+  for (const other of trailers) if (other !== video) other.pause();
+}));

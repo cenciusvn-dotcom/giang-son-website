@@ -20,3 +20,22 @@
 @media(max-width:700px){.portal .class-label strong{font-size:.8rem}.portal .selected-info>p:not(.eyebrow){font-size:.94rem}.portal .class-skill p{font-size:.875rem}.portal .brand small{font-size:.65rem}}
 @media(max-width:420px){.portal .founder-letter h2{font-size:1.5rem}}
 .portal .class-detail{scroll-margin-top:10px}
+
+/* Lộ trình */
+.roadmap{background:#f6f2e3;color:#204737}
+.road-layout{display:grid;grid-template-columns:10fr 11fr;gap:6%;align-items:center;margin-top:42px}
+.road-layout ol{list-style:none;margin:0;padding:0 0 0 9px}
+.road-layout li{position:relative;padding:0 0 30px 32px}
+.road-layout li:last-child{padding-bottom:0}
+.road-layout li:not(:last-child)::before{content:'';position:absolute;left:0;top:12px;height:100%;border-left:1px solid #bfa574}
+.road-layout li::after{content:'';position:absolute;top:7px;left:-5px;width:11px;height:11px;transform:rotate(45deg);background:#96452e;border:2px solid #f6f2e3;outline:1px solid #bfa574}
+.road-layout time{color:#93422d;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem;font-weight:700}
+.road-layout h3{font-size:clamp(1.2rem,1.65vw,1.6rem);line-height:1.4;margin:4px 0 7px;text-wrap:balance}
+.road-layout p{color:#4b604e;font-size:.96rem;line-height:1.75;margin:0}
+.road-layout figure{margin:0;padding:7px;background:#173d31;border:1px solid #ba9964;box-shadow:0 12px 30px #283d2922}
+.road-layout video{display:block;width:100%;aspect-ratio:16/9;background:#10241d}
+.road-layout figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:12px 10px 6px;color:#faf0d3;font-weight:600}
+.road-layout figcaption span{font-size:.85rem;font-weight:400;color:#e5cd9f}
+@media(min-width:1001px) and (max-width:1240px){.portal .header nav{gap:12px}.portal .header nav a{font-size:.78rem}}
+@media(max-width:900px){.road-layout{grid-template-columns:1fr;gap:32px;margin-top:30px}.road-layout li{padding-left:23px}}
+@media(max-width:1000px){.portal .header nav.open{max-height:calc(100dvh - 66px);overflow:auto}}
