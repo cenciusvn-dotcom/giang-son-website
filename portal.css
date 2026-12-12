@@ -23,19 +23,20 @@
 
 /* Lộ trình */
 .roadmap{background:#f6f2e3;color:#204737}
-.road-layout{display:grid;grid-template-columns:10fr 11fr;gap:6%;align-items:center;margin-top:42px}
-.road-layout ol{list-style:none;margin:0;padding:0 0 0 9px}
-.road-layout li{position:relative;padding:0 0 30px 32px}
-.road-layout li:last-child{padding-bottom:0}
-.road-layout li:not(:last-child)::before{content:'';position:absolute;left:0;top:12px;height:100%;border-left:1px solid #bfa574}
-.road-layout li::after{content:'';position:absolute;top:7px;left:-5px;width:11px;height:11px;transform:rotate(45deg);background:#96452e;border:2px solid #f6f2e3;outline:1px solid #bfa574}
-.road-layout time{color:#93422d;letter-spacing:.12em;text-transform:uppercase;font-size:.82rem;font-weight:700}
-.road-layout h3{font-size:clamp(1.2rem,1.65vw,1.6rem);line-height:1.4;margin:4px 0 7px;text-wrap:balance}
+.road-layout{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 32px;padding:0;margin:40px auto 0;max-width:1320px}
+.road-art{position:relative;margin-bottom:18px;border:1px solid #bfa574;padding:4px}
+.road-art button:first-child{display:block;width:100%;padding:0;border:0;cursor:zoom-in;overflow:hidden}
+.road-art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.road-art:hover{border-color:#90442c}
+#play-turn{position:absolute;bottom:14px;left:14px;padding:9px 14px;font-size:.82rem;font-weight:600;background:#153d32;color:#fff7e2;border:1px solid #e6cb91}
+#play-turn:hover{background:#8e402d}
+#turn-dialog{padding:8px;width:min(1120px,95vw,145svh);background:#173d31}
+#turn-video{display:block;width:100%;aspect-ratio:16/9;clear:both;margin-top:48px}
+.road-layout time{display:flex;align-items:center;gap:12px;color:#93422d;letter-spacing:.12em;text-transform:uppercase;font-size:.84rem;font-weight:700}
+.road-layout time::after{content:'';height:1px;background:#cdb890;flex:1}
+.road-layout h3{font-size:clamp(1.2rem,1.55vw,1.5rem);line-height:1.4;margin:6px 0 9px;text-wrap:balance}
 .road-layout p{color:#4b604e;font-size:.96rem;line-height:1.75;margin:0}
-.road-layout figure{margin:0;padding:7px;background:#173d31;border:1px solid #ba9964;box-shadow:0 12px 30px #283d2922}
-.road-layout video{display:block;width:100%;aspect-ratio:16/9;background:#10241d}
-.road-layout figcaption{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:12px 10px 6px;color:#faf0d3;font-weight:600}
-.road-layout figcaption span{font-size:.85rem;font-weight:400;color:#e5cd9f}
+@media(max-width:1050px){.road-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 24px}}
+@media(max-width:660px){.road-layout{grid-template-columns:1fr;margin-top:28px}}
 @media(min-width:1001px) and (max-width:1240px){.portal .header nav{gap:12px}.portal .header nav a{font-size:.78rem}}
-@media(max-width:900px){.road-layout{grid-template-columns:1fr;gap:32px;margin-top:30px}.road-layout li{padding-left:23px}}
 @media(max-width:1000px){.portal .header nav.open{max-height:calc(100dvh - 66px);overflow:auto}}

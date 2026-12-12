@@ -23,3 +23,18 @@ const trailers = document.querySelectorAll('#main-video, #turn-video');
 trailers.forEach(video => video.addEventListener('play', () => {
   for (const other of trailers) if (other !== video) other.pause();
 }));
+
+for (const button of document.querySelectorAll('.road-art button:first-child')) {
+  button.addEventListener('click', () => {
+    const image = button.querySelector('img');
+    $('#lightbox-image').src = image.src;
+    $('#lightbox-image').alt = image.alt;
+    $('#image-caption').textContent = image.alt;
+    showDialog($('#image-dialog'));
+  });
+}
+$('#play-turn').addEventListener('click', () => {
+  showDialog($('#turn-dialog'));
+  $('#turn-video').play().catch(() => $('#turn-video').focus());
+});
+$('#turn-dialog').addEventListener('close', () => $('#turn-video').pause());
