@@ -3,15 +3,36 @@
  const q=s=>document.querySelector(s);
  const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
  const shortNames={khienmay:'Khiên Mây',phuthuyen:'Phu Thuyền',giaodai:'Giáo Dài',lienchau:'Liên Châu',nguoinhai:'Người Nhái',songkiem:'Song Kiếm',trongtran:'Trống Trận',thaythuoc:'Thầy Thuốc',hoaho:'Hỏa Hổ',thanco:'Thần Cơ'};
- let units=[],selected,visible=false;
- let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches;
- function skillRow(s){const row=el('div','class-skill');const icon=el('img');icon.src=s.icon;icon.alt='';icon.width=44;icon.height=44;const body=el('div');const heading=el('h4','',s.name);heading.append(el('small','',s.kind));body.append(heading,el('p','',s.summary));row.append(icon,body);return row;}
- function syncAnimation(){if(!selected)return;const active=playing&&visible&&!document.hidden;const im=q('#selected-cast');const source=active?selected.cast:selected.still;if(im.getAttribute('src')!==source)im.src=source;q('#cast-toggle').textContent=playing?'Tạm dừng diễn hoạt':'Phát diễn hoạt';q('#cast-toggle').setAttribute('aria-pressed',String(playing));}
- function select(u,button){selected=u;for(const b of document.querySelectorAll('.class-strip'))b.setAttribute('aria-pressed',String(b.dataset.class===u.id));q('#selected-class-name').textContent=u.name;q('#selected-class-role').textContent=u.role.toUpperCase();q('#selected-class-type').textContent=u.type;q('#selected-class-description').textContent=u.description;q('#selected-class-image').src=u.image;q('#selected-class-image').alt=`Tranh gốc ${u.name}`;q('#selected-class-skills').replaceChildren(...u.skills.map(skillRow));q('#cast-name').textContent=u.skills[2].name;q('#selected-cast').alt=`Diễn hoạt tuyệt chiêu ${u.skills[2].name} của ${u.name}, sprite gốc`;syncAnimation();if(button&&innerWidth<=1000)q('#class-detail').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});}
- function card(u,i){const b=el('button','class-strip');b.type='button';b.dataset.class=u.id;b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',`${u.name}, ${u.type}, ${u.role}`);const image=el('img');image.src=u.image;image.alt='';image.loading='lazy';const label=el('span','class-label');label.append(el('strong','',shortNames[u.id]||u.name),el('small','',u.role));b.append(image,label);b.addEventListener('click',()=>select(u,b));b.addEventListener('keydown',e=>{const cols=getComputedStyle(b.parentElement).gridTemplateColumns.split(' ').length;let next;if(e.key==='ArrowRight')next=(i+1)%16;if(e.key==='ArrowLeft')next=(i+15)%16;if(e.key==='ArrowDown')next=(i+cols)%16;if(e.key==='ArrowUp')next=(i+16-cols)%16;if(e.key==='Home')next=0;if(e.key==='End')next=15;if(next!==undefined){e.preventDefault();document.querySelectorAll('.class-strip')[next].focus();}});return b;}
- q('#cast-toggle').addEventListener('click',()=>{playing=!playing;syncAnimation();});
- new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;syncAnimation();},{threshold:.05}).observe(q('#class-detail'));
- document.addEventListener('visibilitychange',syncAnimation);
- matchMedia('(prefers-reduced-motion:reduce)').addEventListener('change',e=>{playing=!e.matches;syncAnimation();});
- fetch('characters.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Chưa tải được nhân vật');return r.json();}).then(data=>{units=data;const buttons=units.map(card);q('#class-bank-one').append(...buttons.slice(0,8));q('#class-bank-two').append(...buttons.slice(8));select(units.find(u=>u.id==='songkiem'));}).catch(()=>{q('#class-bank-one').append(el('p','empty-state','Chưa tải được bộ nhân vật. Vui lòng tải lại trang.'));q('#class-detail').hidden=true;});
+ const root=q('#nhan-vat');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let units=[],current=-1,group=0,visible=false,playing=!reduce.matches;
+ const pad=n=>String(n+1).padStart(2,'0');
+ function skillCard(s){const box=el('div','roster-skill');const icon=el('img');icon.src=s.icon;icon.alt='';icon.width=40;icon.height=40;const h=el('h3');h.append(el('small','',s.kind),document.createTextNode(s.name));box.append(icon,h,el('p','',s.summary));return box;}
+ function syncCast(){const u=units[current];if(!u)return;const active=playing&&visible&&!document.hidden;const im=q('#roster-cast');const src=active?u.cast:u.still;if(im.getAttribute('src')!==src)im.src=src;const t=q('#roster-cast-toggle');t.textContent=playing?'Tạm dừng':'Phát diễn hoạt';t.setAttribute('aria-pressed',String(playing));}
+ function renderThumbs(){const box=q('#roster-thumbs');box.replaceChildren(...units.slice(group*8,group*8+8).map((u,k)=>{const i=group*8+k;const b=el('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-label',`${u.name}, ${u.type}`);b.setAttribute('aria-pressed',String(i===current));const im=el('img');im.src=u.image.replace('characters/','characters/thumbs/');im.alt='';b.append(im);b.addEventListener('click',()=>select(i));b.addEventListener('keydown',e=>{const n={ArrowRight:1,ArrowLeft:-1}[e.key];if(!n)return;e.preventDefault();step(n,true);});return b;}));for(const g of document.querySelectorAll('.roster-groups button'))g.setAttribute('aria-pressed',String(+g.dataset.group===group));}
+ function select(i,focus){const u=units[i];if(!u)return;const newGroup=i<8?0:1;current=i;if(newGroup!==group||!q('#roster-thumbs').children.length){group=newGroup;renderThumbs();}
+  for(const b of q('#roster-thumbs').children)b.setAttribute('aria-pressed',String(+b.dataset.i===i));
+  const words=(shortNames[u.id]||u.name).split(' ');const a=words.shift(),b=words.join(' ');
+  q('.roster-name-a').textContent=a;q('.roster-name-b').textContent=b;q('.roster-name-echo').textContent=a+'\n'+b;
+  q('#roster-name').setAttribute('aria-label',u.name);
+  q('#roster-quote').textContent=u.description;q('#roster-full').textContent=u.name;q('#roster-type').textContent=u.type;q('#roster-role').textContent=u.role;
+  q('#roster-skills').replaceChildren(...u.skills.map(skillCard));
+  q('#roster-art').src=u.image;q('#roster-art').alt=`Tranh ${u.name}`;q('#roster-ghost').src=u.image;
+  q('#roster-cast-name').textContent=u.skills[2].name;q('#roster-cast').alt=`Diễn hoạt tuyệt chiêu ${u.skills[2].name} của ${u.name}, sprite gốc`;
+  q('#roster-index').textContent=pad(i);
+  root.classList.remove('is-swap');void root.offsetWidth;root.classList.add('is-swap');
+  syncCast();
+  for(const d of [-1,1]){const n=units[(i+d+units.length)%units.length];if(n)new Image().src=n.image;}
+  if(focus){const t=[...q('#roster-thumbs').children].find(b=>+b.dataset.i===i);t&&t.focus();}
+ }
+ function step(n,focus){select((current+n+units.length)%units.length,focus);}
+ q('#roster-prev').addEventListener('click',()=>step(-1));
+ q('#roster-next').addEventListener('click',()=>step(1));
+ for(const g of document.querySelectorAll('.roster-groups button'))g.addEventListener('click',()=>{const gi=+g.dataset.group;if(gi!==group)select(gi*8);});
+ q('#roster-cast-toggle').addEventListener('click',()=>{playing=!playing;syncCast();});
+ new IntersectionObserver(e=>{visible=e[0].isIntersecting;syncCast();},{threshold:.05}).observe(root);
+ document.addEventListener('visibilitychange',syncCast);
+ reduce.addEventListener('change',e=>{playing=!e.matches;syncCast();});
+ for(const im of [q('#roster-art')])im.addEventListener('animationend',()=>root.classList.remove('is-swap'));
+ fetch('characters.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Chưa tải được nhân vật');return r.json();}).then(data=>{units=data;const start=units.findIndex(u=>u.id==='songkiem');select(start<0?0:start);}).catch(()=>{q('#roster-info').replaceChildren(el('p','roster-quote','Chưa tải được bộ nhân vật. Vui lòng tải lại trang.'));});
 })();

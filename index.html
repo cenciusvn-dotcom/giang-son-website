@@ -6,7 +6,7 @@
  <meta name="description" content="Gầy dựng võ phủ, quy tụ anh tài. Khám phá Giang Sơn: game indie quản lý và chiến thuật 5v5 mang cảm hứng Đại Việt.">
  <meta name="theme-color" content="#163d33"><meta property="og:title" content="Giang Sơn — Võ phủ Đại Việt"><meta property="og:description" content="Từ sân đình, nuôi chí lớn. Game indie Việt về quản lý võ phủ và chiến thuật đội hình."><meta property="og:type" content="website"><meta property="og:image" content="https://cenciusvn-dotcom.github.io/giang-son-website/assets/hero-v3.webp">
  <link rel="icon" href="assets/favicon-crest-red-v5.png"><link rel="preload" href="assets/NotoSerif-var.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/hero-v3.webp" as="image">
- <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=6"><script defer src="app.js?v=6"></script><script defer src="characters.js?v=3"></script>
+ <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=6"><script defer src="app.js?v=6"></script><link rel="stylesheet" href="roster.css?v=1"><script defer src="characters.js?v=4"></script>
 <link rel="canonical" href="https://cenciusvn-dotcom.github.io/giang-son-website/"><meta property="og:url" content="https://cenciusvn-dotcom.github.io/giang-son-website/">
 </head>
 <body class="portal">
@@ -51,19 +51,29 @@
  <div><p class="eyebrow">TRONG VAI MỘT CHỦ PHỦ</p><h2>Giỏi dụng người.<br>Vững một cơ đồ.</h2></div>
  <div class="intro-body"><p class="lead">Một phủ nhỏ. Một chí lớn.</p><p>Giang Sơn kết hợp <strong>quản lý võ phủ</strong>, <strong>chiến thuật đội hình</strong> và <strong>giao đấu tự động 5 đấu 5</strong>. Bạn tìm người có tài, nuôi dưỡng sở trường và chọn cách để họ tỏa sáng cùng nhau.</p><div class="genre-tags"><span>Quản lý</span><span>Chiến thuật</span><span>Auto-battler 5v5</span><span>Cảm hứng Đại Việt</span></div></div>
 </section>
-<section class="portal-classes" id="nhan-vat" aria-labelledby="class-heading">
- <div class="section class-section-inner">
-  <div class="ornament-heading"><p class="eyebrow">THẬP LỤC ANH TÀI · ĐẠI VIỆT</p><h2 id="class-heading">Tìm người cùng chí hướng.</h2><p>Mười sáu lối võ. Muôn vàn thế trận.</p></div>
-  <div class="class-council">
-   <div class="class-bank bank-left"><div class="bank-caption"><span>VÕ DŨNG</span><p>Những người mở thế trận</p></div><div class="class-strips" id="class-bank-one" role="group" aria-label="Tám class võ dũng"></div></div>
-   <div id="class-detail" class="class-detail" aria-labelledby="selected-class-name">
-    <div class="selected-art"><div class="art-halo"></div><img id="selected-class-image" alt=""><span id="selected-class-type"></span></div>
-    <div class="selected-info"><p class="eyebrow" id="selected-class-role"></p><h3 id="selected-class-name"></h3><p id="selected-class-description"></p><div id="selected-class-skills" class="selected-skills"></div></div>
-    <div class="cast-showcase"><div class="cast-stage"><img id="selected-cast" alt=""></div><div class="cast-caption"><span class="eyebrow">MỘT THẾ XUẤT CHIÊU</span><p id="cast-name"></p><button type="button" id="cast-toggle" aria-pressed="true">Tạm dừng diễn hoạt</button><small>Sprite gốc · Chưa ghép VFX, đối thủ</small></div></div>
-   </div>
-   <div class="class-bank bank-right"><div class="bank-caption"><span>KỲ TÀI</span><p>Những sắc thái võ lâm</p></div><div class="class-strips" id="class-bank-two" role="group" aria-label="Tám class kỳ tài"></div></div>
+<section class="roster" id="nhan-vat" aria-labelledby="roster-heading">
+ <div class="roster-ghost" aria-hidden="true"><img id="roster-ghost" alt=""></div>
+ <div class="roster-panel" aria-hidden="true"><span class="roster-seal">GIANG SƠN</span></div>
+ <div class="roster-inner">
+  <nav class="roster-groups" aria-label="Nhóm đấu sĩ">
+   <p class="roster-kicker" id="roster-heading">Thập lục anh tài<small>ĐẠI VIỆT</small></p>
+   <button type="button" data-group="0" aria-pressed="true"><span>Võ Dũng</span><small>Những người mở thế trận</small></button>
+   <button type="button" data-group="1" aria-pressed="false"><span>Kỳ Tài</span><small>Những sắc thái võ lâm</small></button>
+   <p class="roster-count"><b id="roster-index">01</b> / <span>16</span></p>
+  </nav>
+  <div class="roster-info" id="roster-info" aria-live="polite">
+   <h2 class="roster-name" id="roster-name"><span class="roster-name-a"></span><span class="roster-name-b"></span><span class="roster-name-echo" aria-hidden="true"></span></h2>
+   <blockquote class="roster-quote" id="roster-quote"></blockquote>
+   <p class="roster-title"><span class="roster-glyph" aria-hidden="true">◈</span><strong id="roster-full"></strong><span class="roster-badge" id="roster-type"></span><span class="roster-role" id="roster-role"></span></p>
+   <div class="roster-skills" id="roster-skills"></div>
   </div>
-  <p class="class-instruction">Bấm chân dung để xem bộ chiêu và diễn hoạt. Dùng Tab hoặc phím mũi tên để chuyển, Enter để chọn.</p>
+  <figure class="roster-art"><img id="roster-art" alt=""></figure>
+  <div class="roster-cast"><div class="roster-cast-stage"><img id="roster-cast" alt=""></div><div><span>TUYỆT CHIÊU</span><p id="roster-cast-name"></p><button type="button" id="roster-cast-toggle" aria-pressed="true">Tạm dừng</button></div></div>
+  <div class="roster-picker">
+   <button type="button" class="roster-step" id="roster-prev" aria-label="Đấu sĩ trước">‹</button>
+   <div class="roster-thumbs" id="roster-thumbs" role="group" aria-label="Chọn đấu sĩ"></div>
+   <button type="button" class="roster-step" id="roster-next" aria-label="Đấu sĩ sau">›</button>
+  </div>
  </div>
 </section>
 <section class="portal-story" id="cot-truyen" aria-labelledby="story-heading">
