@@ -58,3 +58,18 @@
  .portal-gameplay .game-tabs button{font-size:clamp(11px,3.1vw,15px);letter-spacing:0;padding:10px 0}
 }
 @media(max-width:370px){.portal-gameplay .game-tabs{grid-template-columns:repeat(3,1fr)}}
+
+.more-play{margin-top:64px;scroll-margin-top:100px}
+.more-play h2{margin:10px 0 28px}
+.more-play details{border-top:1px solid #b4bea1}
+.more-play details:last-child{border-bottom:1px solid #b4bea1}
+.more-play summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font:600 clamp(17px,1.6vw,24px)/1.5 Noto,Georgia,serif;padding:17px 0;color:#163d33}
+.more-play summary::-webkit-details-marker{display:none}
+.more-play summary:after{content:'+';font-size:24px}
+.more-play details[open] summary{color:#93392c}
+.more-play details[open] summary:after{content:'−'}
+.more-play details>div{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(0,1fr);align-items:center;gap:4%;padding:4px 0 28px}
+.more-play details p{font-size:1rem;line-height:1.85}
+.detail-zoom{padding:0;border:0;background:none;cursor:zoom-in}
+.detail-zoom img{width:100%;height:auto;display:block}
+@media(max-width:720px){.more-play details>div{grid-template-columns:1fr;gap:16px}.more-play{margin-top:40px}.more-play details p{font-size:.94rem}}

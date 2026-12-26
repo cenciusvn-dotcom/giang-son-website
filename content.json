@@ -8,59 +8,108 @@
   "gallery": [
     {
       "id": "phu",
-      "src": "assets/game-phu.webp",
+      "src": "assets/game-phu.webp?v=2612b",
       "title": "Võ phủ",
       "category": "ui",
-      "note": "Bản thử PC · Một mùa giải 20 tuần"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "cho",
-      "src": "assets/game-cho.webp",
+      "src": "assets/game-cho.webp?v=2612b",
       "title": "Chiêu mộ",
       "category": "ui",
-      "note": "Bản thử PC · Chợ đấu sĩ"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "doi-hinh",
-      "src": "assets/game-doi-hinh.webp",
+      "src": "assets/game-doi-hinh.webp?v=2612b",
       "title": "Đội hình",
       "category": "ui",
-      "note": "Bản thử PC · 16 binh chủng Đại Việt"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "tran",
-      "src": "assets/game-tran.webp",
+      "src": "assets/game-tran.webp?v=2612b",
       "title": "Giao đấu",
       "category": "combat",
-      "note": "Bản thử PC · Trận tự động 5 đấu 5"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "the",
-      "src": "assets/game-the.webp",
+      "src": "assets/game-the.webp?v=2612b",
       "title": "Tuyệt Học",
       "category": "ui",
-      "note": "Bản thử PC · 96 nhánh Tuyệt Học"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "phan-xu",
-      "src": "assets/game-phan-xu.webp",
+      "src": "assets/game-phan-xu.webp?v=2612b",
       "title": "Phân xử",
       "category": "ui",
-      "note": "Bản thử PC · Chuyện trong phủ"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "cho-go",
-      "src": "assets/game-cho-go.webp",
+      "src": "assets/game-cho-go.webp?v=2612b",
       "title": "Chợ Gò",
       "category": "ui",
-      "note": "Bản thử PC · Tuần 14"
+      "note": "V6B · 26/12/2026"
     },
     {
       "id": "giai",
-      "src": "assets/game-giai.webp",
+      "src": "assets/game-giai.webp?v=2612b",
       "title": "Giải đấu",
       "category": "ui",
-      "note": "Bản thử PC · Làng → Huyện → Trấn"
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "lenh",
+      "title": "Chiến thuật và lệnh riêng",
+      "category": "ui",
+      "src": "assets/game-lenh.webp?v=2612b",
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "ho-so",
+      "title": "Hồ sơ đấu sĩ",
+      "category": "ui",
+      "src": "assets/game-ho-so.webp?v=2612b",
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "loi-dai",
+      "title": "Lôi Đài Đơn và Lôi Đài Ba",
+      "category": "ui",
+      "src": "assets/game-loi-dai.webp?v=2612b",
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "co-so",
+      "title": "Tám cơ sở trong phủ",
+      "category": "ui",
+      "src": "assets/game-co-so.webp?v=2612b",
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "tinh-that",
+      "title": "Tĩnh Thất cho quân dự bị",
+      "category": "ui",
+      "src": "assets/game-tinh-that.webp?v=2612b",
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "tham-bao",
+      "title": "Thám Báo và do thám đối thủ",
+      "category": "ui",
+      "src": "assets/game-tham-bao.webp?v=2612b",
+      "note": "V6B · 26/12/2026"
+    },
+    {
+      "id": "van-du",
+      "title": "Bùi Khê và Vân Du",
+      "category": "ui",
+      "src": "assets/game-van-du.webp?v=2612b",
+      "note": "V6B · 26/12/2026 · Xem trước"
     },
     {
       "id": "hoi-lang",
@@ -111,7 +160,7 @@
       "date": "2026-12-26",
       "tag": "Bản thử PC",
       "title": "Từ lời hỏi mua đến trận tranh Cúp",
-      "image": "assets/game-giai.webp",
+      "image": "assets/game-giai.webp?v=2612b",
       "excerpt": "Các phủ khác có thể hỏi mua người mỗi tuần. Bạn sẽ bán hay giữ đội hình cho cuối mùa?",
       "body": "Khi nhận được lời hỏi mua, hãy xem ai có thể lấp chỗ trống nếu bạn gật đầu. Số bạc thu về có thể giúp phủ chiêu mộ người mới, nhưng người đó còn cần thời gian luyện chiêu.\n\nTrước trận, bạn có thể xem minh họa chiến thuật và giao lệnh riêng cho từng đấu sĩ. Trong trận, nhấn Tab để chuyển giữa tốc độ thường và nhanh gấp đôi. Sau trận, xem lại MVP và kinh nghiệm từng người nhận được.\n\nNếu máy thiếu bộ nhớ, hãy thử chế độ Hình nhẹ. Bản cập nhật cũng sửa cách tính kinh nghiệm ở Cúp và cách chuyển kinh nghiệm di sản."
     },
@@ -120,7 +169,7 @@
       "date": "2026-12-26",
       "tag": "Đang phát triển",
       "title": "Bùi Khê và những chuyến Vân Du",
-      "image": "assets/len-duong.webp",
+      "image": "assets/game-van-du.webp?v=2612b",
       "excerpt": "Bản thử giới thiệu Bùi Khê. Chuyến đi mới sẽ mở trong bản đầy đủ.",
       "body": "Trong Early Access, bạn có thể xem phần giới thiệu Bùi Khê. Những chuyến Vân Du mới vẫn khóa. Nếu bản lưu cũ còn chuyến đi dở hoặc người đang chờ ký, bạn vẫn có thể giải quyết phần còn lại.\n\nBản đang phát triển có 40 câu chuyện được chia cảnh và 16 người có thể theo về phủ. Đây là nội dung dành cho bản đầy đủ."
     },

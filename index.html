@@ -6,7 +6,7 @@
  <meta name="description" content="Quản lý phủ Long Vân qua mùa giải 20 tuần. Chiêu mộ, luyện chiêu và xếp năm đấu sĩ tranh suất Quốc tuyển Đại Việt trong game chiến thuật PC Giang Sơn.">
  <meta name="theme-color" content="#163d33"><meta property="og:title" content="Giang Sơn — Võ phủ Đại Việt"><meta property="og:description" content="Từ sân đình, nuôi chí lớn. Game indie Việt về quản lý võ phủ và chiến thuật đội hình."><meta property="og:type" content="website"><meta property="og:image" content="https://cenciusvn-dotcom.github.io/giang-son-website/assets/hero-v3.webp">
  <link rel="icon" href="assets/favicon-crest-red-v5.png"><link rel="preload" href="assets/NotoSerif-var.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/hero-v3.webp" as="image">
- <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=2612"><script defer src="app.js?v=2612"></script><link rel="stylesheet" href="roster.css?v=1"><script defer src="characters.js?v=4"></script>
+ <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="portal.css?v=2612b"><script defer src="app.js?v=2612b"></script><link rel="stylesheet" href="roster.css?v=1"><script defer src="characters.js?v=4"></script>
 <link rel="canonical" href="https://cenciusvn-dotcom.github.io/giang-son-website/"><meta property="og:url" content="https://cenciusvn-dotcom.github.io/giang-son-website/">
 </head>
 <body class="portal">
@@ -50,16 +50,46 @@
 <button role="tab" id="tab-cho-go" aria-controls="game-panel" aria-selected="false" tabindex="-1" data-game="cho-go">Chợ Gò</button>
 <button role="tab" id="tab-giai" aria-controls="game-panel" aria-selected="false" tabindex="-1" data-game="giai">Giải đấu</button></div>
  <div class="game-panel" id="game-panel" role="tabpanel" aria-labelledby="tab-phu">
- <button type="button" class="game-image" id="zoom-game" aria-label="Phóng to ảnh trong game"><img id="game-img" src="assets/game-phu.webp" alt="Sân phủ Long Vân" loading="lazy"></button>
+ <button type="button" class="game-image" id="zoom-game" aria-label="Phóng to ảnh trong game"><img id="game-img" src="assets/game-phu.webp?v=2612b" alt="Sân phủ Long Vân" loading="lazy"></button>
  <div class="game-copy"><span class="eyebrow" id="game-label">Một mùa giải 20 tuần</span><h3 id="game-title">Tuần này gặp ai?</h3><p id="game-text">Từ sân phủ Long Vân, bạn xem lịch đấu, kiểm tra ngân quỹ và chọn việc cần làm trước khi gặp đối thủ tiếp theo.</p><a class="text-link" href="#nhan-vat">Xem 16 binh chủng →</a></div></div>
- <p class="scope-note">Bản thử còn có Lôi Đài, Tĩnh Thất và truyền nghề. Vân Du mới giới thiệu Bùi Khê. Hội võ Bát Quốc nằm trong lộ trình phát triển.</p>
+ <div class="more-play" id="tinh-nang">
+ <p class="eyebrow">TRONG VÀ NGOÀI SỚI ĐẤU</p><h2>Giữa hai trận đấu</h2>
+ <details name="tinh-nang" open>
+ <summary>Chiến thuật và lệnh riêng</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Chiến thuật và lệnh riêng"><img loading="lazy" width="1440" height="810" src="assets/game-lenh.webp?v=2612b" alt="Chiến thuật và lệnh riêng"></button><p>Chọn cách đánh chung rồi giao việc cho từng đấu sĩ. Bạn có thể để người cầm khiên hộ vệ tay cung, hoặc cho một mũi tấn công vòng ra sau lưng đối thủ.</p></div>
+ </details>
+<details name="tinh-nang" >
+ <summary>Hồ sơ đấu sĩ</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Hồ sơ đấu sĩ"><img loading="lazy" width="1440" height="810" src="assets/game-ho-so.webp?v=2612b" alt="Hồ sơ đấu sĩ"></button><p>Hai người cùng nghề vẫn có thể khác xa nhau. Trong hồ sơ này, Liều Mạng II giúp Trần Công Thuận tăng 22% công nhưng giảm 8% máu. Bạn sẽ xếp ai bên cạnh để che chắn cho anh?</p></div>
+ </details>
+<details name="tinh-nang" >
+ <summary>Lôi Đài Đơn và Lôi Đài Ba</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Lôi Đài Đơn và Lôi Đài Ba"><img loading="lazy" width="1440" height="810" src="assets/game-loi-dai.webp?v=2612b" alt="Lôi Đài Đơn và Lôi Đài Ba"></button><p>Tuần 4, chọn một người đủ sức tự mình giữ sới. Tuần 9, chọn bộ ba phối hợp tốt nhất. Tám phủ đấu loại trực tiếp từ tứ kết đến chung kết ngay trong tuần.</p></div>
+ </details>
+<details name="tinh-nang" >
+ <summary>Tám cơ sở trong phủ</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Tám cơ sở trong phủ"><img loading="lazy" width="1440" height="810" src="assets/game-co-so.webp?v=2612b" alt="Tám cơ sở trong phủ"></button><p>Nâng Doanh Trại để có thêm chỗ cho người mới, đầu tư vào Võ Đường để tăng kinh nghiệm thi đấu hoặc dành bạc cho Y Quán khi đội có người bị thương.</p></div>
+ </details>
+<details name="tinh-nang" >
+ <summary>Tĩnh Thất cho quân dự bị</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Tĩnh Thất cho quân dự bị"><img loading="lazy" width="1440" height="810" src="assets/game-tinh-that.webp?v=2612b" alt="Tĩnh Thất cho quân dự bị"></button><p>Chọn tối đa ba người dự bị để nhận kinh nghiệm luyện tập. Mỗi ô có thể tự động nhận người khi còn trống. Hãy dành chỗ cho người bạn định đưa vào đội chính.</p></div>
+ </details>
+<details name="tinh-nang" >
+ <summary>Thám Báo và do thám đối thủ</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Thám Báo và do thám đối thủ"><img loading="lazy" width="1440" height="810" src="assets/game-tham-bao.webp?v=2612b" alt="Thám Báo và do thám đối thủ"></button><p>Xem thành tích của đối thủ trước khi chốt đội hình. Khi Thám Báo đạt cấp 4, bạn có thể xem từng đấu sĩ bên kia để chọn cách đối phó.</p></div>
+ </details>
+<details name="tinh-nang" >
+ <summary>Bùi Khê và Vân Du · Xem trước</summary>
+ <div><button type="button" class="detail-zoom" aria-label="Xem lớn ảnh Bùi Khê và Vân Du"><img loading="lazy" width="1440" height="810" src="assets/game-van-du.webp?v=2612b" alt="Bùi Khê và Vân Du"></button><p>Trong Early Access, bạn có thể xem hồ sơ và chiêu thức của Bùi Khê. Chuyến Vân Du mới chỉ mở trong bản đầy đủ.</p></div>
+ </details>
+ </div>
 </section>
 <section class="media-section portal-media" id="thu-vien" aria-labelledby="media-heading">
  <div class="section">
   <div class="ornament-heading"><p class="eyebrow">TIẾNG TRỐNG ĐÃ VANG</p><h2 id="media-heading">Một thoáng Giang Sơn.</h2><p>Quê nhà, võ phủ và những cuộc tranh tài.</p></div>
   <div class="trailer-feature"><video id="main-video" controls preload="none" poster="assets/bat-quoc.webp" playsinline aria-label="Trailer giới thiệu Giang Sơn"></video><div class="trailer-caption"><div><span class="eyebrow">TRAILER GIỚI THIỆU · 50 GIÂY</span><h3 id="trailer-title">Từ sân đình, nuôi chí lớn.</h3></div><span>Hình ảnh từ bản đang phát triển</span></div></div>
   <div class="gallery-intro"><p>Những trang sổ võ phủ</p><span>Kéo ngang để xem thêm · Bấm ảnh để phóng lớn</span></div><div class="gallery" id="gallery"></div>
-  <p class="scope-note">Ảnh chụp bản thử PC và tranh minh họa. Hình ảnh có thể thay đổi trong quá trình phát triển.</p>
+  <p class="scope-note">15 ảnh chụp bản thử PC ngày 26/12/2026 và bộ tranh minh họa. Hình ảnh có thể thay đổi trong quá trình phát triển.</p>
  </div>
 </section>
 

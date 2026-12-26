@@ -41,7 +41,7 @@ const games={
     "image": "game-the",
     "label": "96 nhánh Tuyệt Học",
     "title": "Cùng nghề, khác chiêu",
-    "text": "Khi đấu sĩ lên cấp, bạn chọn thẻ để luyện kỹ năng. Đến lượt chọn Tuyệt Học, hãy so hai hướng phát triển và chọn một hướng phù hợp với cả đội.",
+    "text": "Cung Thủ có thể chọn Vạn Tiễn Quy Tâm để dồn sát thương vào một mục tiêu, hoặc Hỏa Vũ Phủ Thành để đốt cả vùng. Nếu đối thủ tản ra, bạn chọn chiêu nào?",
     "alt": "Tuyệt Học trong bản thử Giang Sơn"
   },
   "phan-xu": {
@@ -67,7 +67,7 @@ const games={
   }
 };
 const tabs=[...document.querySelectorAll('[data-game]')];
-function selectGame(t){for(const b of tabs){const on=b===t;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;}const g=games[t.dataset.game];$('#game-img').src=`assets/${g.image}.webp`;$('#game-img').alt=g.alt;$('#game-label').textContent=g.label;$('#game-title').innerText=g.title;$('#game-text').textContent=g.text;$('#game-panel').setAttribute('aria-labelledby',t.id);}
+function selectGame(t){for(const b of tabs){const on=b===t;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;}const g=games[t.dataset.game];$('#game-img').src=`assets/${g.image}.webp?v=2612b`;$('#game-img').alt=g.alt;$('#game-label').textContent=g.label;$('#game-title').innerText=g.title;$('#game-text').textContent=g.text;$('#game-panel').setAttribute('aria-labelledby',t.id);}
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>selectGame(t));t.addEventListener('keydown',e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i+tabs.length-1)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==undefined){e.preventDefault();tabs[j].focus();selectGame(tabs[j]);}});});
 function renderGallery(){const root=$('#gallery');root.replaceChildren();const rows=content.gallery.filter(x=>activeFilter==='all'||x.category===activeFilter);if(!rows.length){root.append(node('p','empty-state','Hình ảnh đang được cập nhật.'));return;}for(const x of rows){const b=node('button','gallery-item');const im=node('img');im.src=safeURL(x.src);im.alt=x.title;im.loading='lazy';b.append(im,node('h3','',x.title),node('span','',x.note));b.addEventListener('click',()=>{$('#lightbox-image').src=safeURL(x.src);$('#lightbox-image').alt=x.title;$('#image-caption').textContent=`${x.title} · ${x.note}`;showDialog($('#image-dialog'));});root.append(b);}}
 const dateText=s=>{const d=new Date(s+'T12:00:00');return Number.isNaN(+d)?'':new Intl.DateTimeFormat('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric'}).format(d);};
@@ -146,3 +146,13 @@ document.querySelector('#zoom-game').addEventListener('click',()=>{
   $('#image-caption').textContent=$('#game-img').alt;
   showDialog($('#image-dialog'));
 });
+
+for(const btn of document.querySelectorAll('.detail-zoom')){
+  btn.addEventListener('click',()=>{
+    const img=btn.querySelector('img');
+    $('#lightbox-image').src=img.src;
+    $('#lightbox-image').alt=img.alt;
+    $('#image-caption').textContent=img.alt;
+    showDialog($('#image-dialog'));
+  });
+}
