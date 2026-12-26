@@ -8,7 +8,64 @@ for(const d of document.querySelectorAll('dialog')){d.querySelector('.dialog-clo
 $('.menu-toggle').addEventListener('click',()=>{const open=$('#nav').classList.toggle('open');$('.menu-toggle').setAttribute('aria-expanded',String(open));});
 $('#nav').addEventListener('click',e=>{if(e.target.closest('a')){$('#nav').classList.remove('open');$('.menu-toggle').setAttribute('aria-expanded','false');}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#nav').classList.remove('open');$('.menu-toggle').setAttribute('aria-expanded','false');}});
-const games={phu:{image:'phu',label:'MỘT NƠI ĐỂ TRỞ VỀ',title:'Dựng nền móng.\nNuôi chí đường dài.',text:'Cân đối ngân khố, chăm lo đấu sĩ và phát triển cơ sở. Mái phủ lớn lên cùng những người đã chọn ở lại với bạn.',alt:'Mockup mỹ thuật màn Phủ'},'doi-hinh':{image:'doi-hinh',label:'THẾ TRẬN NẰM TRONG TAY BẠN',title:'Đúng người.\nĐúng vị trí.',text:'Chọn năm đấu sĩ, sắp xếp vị trí và chuẩn bị chiến thuật. Khi tiếng trống vang lên, đội hình tự động giao đấu; sự chuẩn bị trước trận sẽ lên tiếng.',alt:'Mockup mỹ thuật màn Đội hình'},cho:{image:'cho',label:'NHÌN RA TÀI NĂNG',title:'Có người giữ sới.\nCó người giữ đội.',text:'Chiêu mộ những đấu sĩ có sở trường riêng, cân nhắc tiềm năng và khả năng phối hợp. Đào tạo, truyền nghề để thế hệ sau tiếp nối người đi trước.',alt:'Mockup mỹ thuật màn Chợ chiêu mộ'}};
+const games={
+  "phu": {
+    "image": "game-phu",
+    "label": "Một mùa giải 20 tuần",
+    "title": "Tuần này gặp ai?",
+    "text": "Từ sân phủ Long Vân, bạn xem lịch đấu, kiểm tra ngân quỹ và chọn việc cần làm trước khi gặp đối thủ tiếp theo.",
+    "alt": "Võ phủ trong bản thử Giang Sơn"
+  },
+  "cho": {
+    "image": "game-cho",
+    "label": "Chợ đấu sĩ",
+    "title": "Ký ngay hay chờ?",
+    "text": "Một tay cung giỏi có thể cứu trận tới. Nhưng sau khoản bạc ký người, bạn còn phải trả lương mỗi tuần. Hãy nhìn cả tuổi lẫn thiên phú trước khi chọn.",
+    "alt": "Chiêu mộ trong bản thử Giang Sơn"
+  },
+  "doi-hinh": {
+    "image": "game-doi-hinh",
+    "label": "16 binh chủng Đại Việt",
+    "title": "Ai giữ tuyến sau?",
+    "text": "Chọn năm đấu sĩ, đặt họ vào ba tuyến rồi giao lệnh riêng. Nếu đối thủ thường xuyên áp sát Cung Thủ, bạn sẽ cử ai ở lại bảo vệ?",
+    "alt": "Đội hình trong bản thử Giang Sơn"
+  },
+  "tran": {
+    "image": "game-tran",
+    "label": "Trận tự động 5 đấu 5",
+    "title": "Đọc thế trận",
+    "text": "Khi trống vang, cả đội tự giao đấu. Nhấn Tab để đổi tốc độ giữa ×1 và ×2. Hãy nhìn xem ai bị hạ đầu tiên để tìm chỗ cần đổi ở trận sau.",
+    "alt": "Giao đấu trong bản thử Giang Sơn"
+  },
+  "the": {
+    "image": "game-the",
+    "label": "96 nhánh Tuyệt Học",
+    "title": "Cùng nghề, khác chiêu",
+    "text": "Khi đấu sĩ lên cấp, bạn chọn thẻ để luyện kỹ năng. Đến lượt chọn Tuyệt Học, hãy so hai hướng phát triển và chọn một hướng phù hợp với cả đội.",
+    "alt": "Tuyệt Học trong bản thử Giang Sơn"
+  },
+  "phan-xu": {
+    "image": "game-phan-xu",
+    "label": "Chuyện trong phủ",
+    "title": "Bạn đứng về phía ai?",
+    "text": "Hai đấu sĩ có công với phủ lại bất hòa. Bạn nghe từng người kể rồi phân xử. Quyết định ấy có thể khiến một người viết thư từ biệt.",
+    "alt": "Phân xử trong bản thử Giang Sơn"
+  },
+  "cho-go": {
+    "image": "game-cho-go",
+    "label": "Tuần 14",
+    "title": "Còn bao nhiêu bạc?",
+    "text": "Chợ Gò mở vào tuần 14. Xem món nào đáng mua cho chặng cuối mùa và kiểm tra chỗ trống trong kho trước khi xuống tiền.",
+    "alt": "Chợ Gò trong bản thử Giang Sơn"
+  },
+  "giai": {
+    "image": "game-giai",
+    "label": "Làng → Huyện → Trấn",
+    "title": "Đường tới Quốc tuyển",
+    "text": "Tám phủ cùng bậc đấu vòng tròn. Cuối mùa còn có Cúp loại trực tiếp. Vượt qua bậc Trấn để giành quyền đại diện Đại Việt.",
+    "alt": "Giải đấu trong bản thử Giang Sơn"
+  }
+};
 const tabs=[...document.querySelectorAll('[data-game]')];
 function selectGame(t){for(const b of tabs){const on=b===t;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;}const g=games[t.dataset.game];$('#game-img').src=`assets/${g.image}.webp`;$('#game-img').alt=g.alt;$('#game-label').textContent=g.label;$('#game-title').innerText=g.title;$('#game-text').textContent=g.text;$('#game-panel').setAttribute('aria-labelledby',t.id);}
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>selectGame(t));t.addEventListener('keydown',e=>{let j;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i+tabs.length-1)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==undefined){e.preventDefault();tabs[j].focus();selectGame(tabs[j]);}});});
@@ -81,3 +138,11 @@ for (const video of trailers) {
 document.addEventListener('visibilitychange', syncMusic);
 window.addEventListener('pagehide', () => music.pause());
 window.addEventListener('pageshow', syncMusic);
+
+selectGame(tabs[0]);
+document.querySelector('#zoom-game').addEventListener('click',()=>{
+  $('#lightbox-image').src=$('#game-img').src;
+  $('#lightbox-image').alt=$('#game-img').alt;
+  $('#image-caption').textContent=$('#game-img').alt;
+  showDialog($('#image-dialog'));
+});

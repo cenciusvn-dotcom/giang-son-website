@@ -8,31 +8,59 @@
   "gallery": [
     {
       "id": "phu",
-      "src": "assets/phu.webp",
-      "title": "Phủ Long Vân",
+      "src": "assets/game-phu.webp",
+      "title": "Võ phủ",
       "category": "ui",
-      "note": "Mockup mỹ thuật · Màn Phủ"
-    },
-    {
-      "id": "doi-hinh",
-      "src": "assets/doi-hinh.webp",
-      "title": "Bày binh bố trận",
-      "category": "ui",
-      "note": "Mockup mỹ thuật · Đội hình"
-    },
-    {
-      "id": "combat",
-      "src": "assets/combat.webp",
-      "title": "Giao đấu 5 đấu 5",
-      "category": "combat",
-      "note": "Hình ảnh từ engine thử nghiệm"
+      "note": "Bản thử PC · Một mùa giải 20 tuần"
     },
     {
       "id": "cho",
-      "src": "assets/cho.webp",
-      "title": "Tìm người có tài",
+      "src": "assets/game-cho.webp",
+      "title": "Chiêu mộ",
       "category": "ui",
-      "note": "Mockup mỹ thuật · Chợ chiêu mộ"
+      "note": "Bản thử PC · Chợ đấu sĩ"
+    },
+    {
+      "id": "doi-hinh",
+      "src": "assets/game-doi-hinh.webp",
+      "title": "Đội hình",
+      "category": "ui",
+      "note": "Bản thử PC · 16 binh chủng Đại Việt"
+    },
+    {
+      "id": "tran",
+      "src": "assets/game-tran.webp",
+      "title": "Giao đấu",
+      "category": "combat",
+      "note": "Bản thử PC · Trận tự động 5 đấu 5"
+    },
+    {
+      "id": "the",
+      "src": "assets/game-the.webp",
+      "title": "Tuyệt Học",
+      "category": "ui",
+      "note": "Bản thử PC · 96 nhánh Tuyệt Học"
+    },
+    {
+      "id": "phan-xu",
+      "src": "assets/game-phan-xu.webp",
+      "title": "Phân xử",
+      "category": "ui",
+      "note": "Bản thử PC · Chuyện trong phủ"
+    },
+    {
+      "id": "cho-go",
+      "src": "assets/game-cho-go.webp",
+      "title": "Chợ Gò",
+      "category": "ui",
+      "note": "Bản thử PC · Tuần 14"
+    },
+    {
+      "id": "giai",
+      "src": "assets/game-giai.webp",
+      "title": "Giải đấu",
+      "category": "ui",
+      "note": "Bản thử PC · Làng → Huyện → Trấn"
     },
     {
       "id": "hoi-lang",
@@ -78,6 +106,24 @@
     }
   ],
   "news": [
+    {
+      "id": "mua-giai-2612",
+      "date": "2026-12-26",
+      "tag": "Bản thử PC",
+      "title": "Từ lời hỏi mua đến trận tranh Cúp",
+      "image": "assets/game-giai.webp",
+      "excerpt": "Các phủ khác có thể hỏi mua người mỗi tuần. Bạn sẽ bán hay giữ đội hình cho cuối mùa?",
+      "body": "Khi nhận được lời hỏi mua, hãy xem ai có thể lấp chỗ trống nếu bạn gật đầu. Số bạc thu về có thể giúp phủ chiêu mộ người mới, nhưng người đó còn cần thời gian luyện chiêu.\n\nTrước trận, bạn có thể xem minh họa chiến thuật và giao lệnh riêng cho từng đấu sĩ. Trong trận, nhấn Tab để chuyển giữa tốc độ thường và nhanh gấp đôi. Sau trận, xem lại MVP và kinh nghiệm từng người nhận được.\n\nNếu máy thiếu bộ nhớ, hãy thử chế độ Hình nhẹ. Bản cập nhật cũng sửa cách tính kinh nghiệm ở Cúp và cách chuyển kinh nghiệm di sản."
+    },
+    {
+      "id": "van-du-2612",
+      "date": "2026-12-26",
+      "tag": "Đang phát triển",
+      "title": "Bùi Khê và những chuyến Vân Du",
+      "image": "assets/len-duong.webp",
+      "excerpt": "Bản thử giới thiệu Bùi Khê. Chuyến đi mới sẽ mở trong bản đầy đủ.",
+      "body": "Trong Early Access, bạn có thể xem phần giới thiệu Bùi Khê. Những chuyến Vân Du mới vẫn khóa. Nếu bản lưu cũ còn chuyến đi dở hoặc người đang chờ ký, bạn vẫn có thể giải quyết phần còn lại.\n\nBản đang phát triển có 40 câu chuyện được chia cảnh và 16 người có thể theo về phủ. Đây là nội dung dành cho bản đầy đủ."
+    },
     {
       "id": "mo-dau",
       "date": "2026-12-10",
