@@ -1,9 +1,9 @@
 {
   "facebook": "https://www.facebook.com/profile.php?id=61597168362340",
   "trailer": {
-    "src": "assets/trailer.mp4",
-    "poster": "assets/bat-quoc.webp",
-    "title": "Từ sân đình, nuôi chí lớn."
+    "src": "assets/trailer.mp4?v=vo-dai-60",
+    "poster": "assets/vo-dai.webp",
+    "title": "Giang Sơn · Võ Đài"
   },
   "gallery": [
     {
@@ -168,10 +168,10 @@
       "id": "van-du-2612",
       "date": "2026-12-26",
       "tag": "Đang phát triển",
-      "title": "Bùi Khê và những chuyến Vân Du",
+      "title": "Vân Du dự kiến hoàn thiện trong tháng 1/2027",
       "image": "assets/game-van-du.webp?v=2612b",
-      "excerpt": "Bản thử giới thiệu Bùi Khê. Chuyến đi mới sẽ mở trong bản đầy đủ.",
-      "body": "Trong Early Access, bạn có thể xem phần giới thiệu Bùi Khê. Những chuyến Vân Du mới vẫn khóa. Nếu bản lưu cũ còn chuyến đi dở hoặc người đang chờ ký, bạn vẫn có thể giải quyết phần còn lại.\n\nBản đang phát triển có 40 câu chuyện được chia cảnh và 16 người có thể theo về phủ. Đây là nội dung dành cho bản đầy đủ."
+      "excerpt": "Đưa đấu sĩ lên Núi Tản luyện nghề, đến Vân Đồn kiếm bạc hoặc tìm sách võ ở Thăng Long.",
+      "body": "Bạn sẽ cử ai đi xa khi phủ sắp có trận quan trọng? Người đi Vân Du sẽ vắng mặt trong đội hình. Hãy chọn điểm đến theo điều phủ đang cần và tính xem ai có thể thay họ trên sới.\n\nNúi Tản giúp đấu sĩ tích lũy kinh nghiệm. Vân Đồn là nơi kiếm bạc, Phong Châu có thuốc, còn Thăng Long có sách võ mang về cho người ở lại. Dọc đường, đấu sĩ có thể gặp người muốn theo về phủ.\n\nPhần Vân Du đang được phát triển với 40 câu chuyện và 16 người có thể theo về phủ. Trong số các kỳ nhân có Bùi Khê, cô gái từng chắn hổ giữa đèo.\n\nDự kiến hoàn thiện Vân Du trong tháng 1/2027. Bản Early Access hiện cho xem hồ sơ và chiêu thức của Bùi Khê. Chuyến đi mới sẽ mở trong bản đầy đủ."
     },
     {
       "id": "mo-dau",
@@ -186,10 +186,10 @@
       "id": "trailer-v2",
       "date": "2026-12-10",
       "tag": "Trailer",
-      "title": "50 giây ghé thăm thế giới Giang Sơn",
+      "title": "Nhìn lại trailer đầu tiên của Giang Sơn",
       "image": "assets/luyen-vo.webp",
       "excerpt": "Từ không gian võ phủ đến trận giao đấu 5v5, một cái nhìn đầu tiên về hành trình đang được xây dựng.",
-      "body": "Trailer giới thiệu mới tập hợp tranh mở đầu, mockup mỹ thuật giao diện và một đoạn combat liên tục từ engine 5v5.\n\nBạn có thể xem trailer trong mục Trailer & hình ảnh trên trang này. Các cảnh quản lý thể hiện định hướng mỹ thuật; phần giao đấu được ghi lại từ bản thử engine.\n\nGiang Sơn vẫn đang trong quá trình phát triển. Trailer giới thiệu tinh thần và hướng đi của dự án, chưa phải thông báo phát hành."
+      "body": "Trailer 50 giây ngày 10/12 ghi lại những phác thảo đầu tiên về võ phủ và trận đấu 5 đấu 5. Trang chủ hiện chiếu bản Võ Đài dài 60 giây."
     },
     {
       "id": "demo",

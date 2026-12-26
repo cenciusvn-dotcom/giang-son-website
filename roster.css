@@ -98,3 +98,29 @@
 @media(max-width:700px){.roster-skills{grid-template-columns:1fr}}
 @media(max-width:420px){.roster-art{height:380px}.roster-panel{height:410px}.roster-step{display:none}.roster-quote{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){.roster *{animation:none!important;transition:none!important}}
+
+/* Chân dung V6B dùng chung một nền, giữ phần trong suốt quanh tóc và khăn. */
+.roster-panel{background:linear-gradient(145deg,#123d35aa,#103b3270 48%,#0a2a23ed 96%),url('assets/characters/anh-tai/son-thuy.webp') left center/cover}
+.roster-panel::before{background:radial-gradient(ellipse at 60% 40%,#fff1c426,transparent 65%)}
+.roster-ghost img{object-position:50% 24%;opacity:.085}
+.roster-thumbs{isolation:isolate;gap:0;padding:0 14px;overflow:hidden;background:linear-gradient(0deg,#0b2823ef,transparent 75%);border-bottom:2px solid #c9a65b}
+.roster-thumbs button,.roster-thumbs button[aria-pressed=true]{border:0;box-shadow:none;background:none;transform:none;overflow:visible}
+.roster-thumbs button{height:102px;width:64px}
+.roster-thumbs button img{width:160%;max-width:none;height:auto;left:-30%;top:auto;bottom:-3%;transform:none;opacity:1;filter:saturate(.64) brightness(.82) drop-shadow(0 2px 3px #061c19b0);transition:transform .22s,filter .22s;pointer-events:none}
+.roster-thumbs button:is(:hover,:focus-visible,[aria-pressed=true]){z-index:2}
+.roster-thumbs button:is(:hover,:focus-visible,[aria-pressed=true]) img{transform:scale(1.1);transform-origin:bottom;filter:drop-shadow(0 0 4px #ffde89)}
+.roster-thumbs button[aria-pressed=true]::after{content:'';position:absolute;bottom:0;left:10%;right:10%;height:4px;background:#ffe391}
+.roster-thumbs button:focus-visible{outline:2px solid #ffe391;outline-offset:-2px}
+@media(min-width:1101px){
+ .roster{scroll-margin-top:-30px}
+ .roster-art{bottom:clamp(102px,8.5vw,124px);height:calc(100% - clamp(102px,8.5vw,124px));right:13%}
+ .roster-art img{max-width:100%;object-fit:contain;object-position:center bottom}
+ .roster-picker{bottom:16px}
+ .roster-thumbs button{width:clamp(49px,4.5vw,68px);height:clamp(92px,8vw,124px)}
+}
+@media(max-width:1100px){
+ .roster-thumbs{display:grid;grid-template-columns:repeat(8,1fr);width:min(100%,560px);background:linear-gradient(0deg,#113830 10%,transparent 93%)}
+ .roster-thumbs button{width:100%;height:auto;aspect-ratio:1/1.9;min-width:0}
+ .roster-art img{object-fit:contain;max-width:100%}
+}
+@media(max-width:550px){.roster-step{display:none}.roster-thumbs{padding:0 8px}.roster-groups{column-gap:6px}}

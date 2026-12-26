@@ -9,7 +9,8 @@
  const pad=n=>String(n+1).padStart(2,'0');
  function skillCard(s){const box=el('div','roster-skill');const icon=el('img');icon.src=s.icon;icon.alt='';icon.width=40;icon.height=40;const h=el('h3');h.append(el('small','',s.kind),document.createTextNode(s.name));box.append(icon,h,el('p','',s.summary));return box;}
  function syncCast(){const u=units[current];if(!u)return;const active=playing&&visible&&!document.hidden;const im=q('#roster-cast');const src=active?u.cast:u.still;if(im.getAttribute('src')!==src)im.src=src;const t=q('#roster-cast-toggle');t.textContent=playing?'Tạm dừng':'Phát diễn hoạt';t.setAttribute('aria-pressed',String(playing));}
- function renderThumbs(){const box=q('#roster-thumbs');box.replaceChildren(...units.slice(group*8,group*8+8).map((u,k)=>{const i=group*8+k;const b=el('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-label',`${u.name}, ${u.type}`);b.setAttribute('aria-pressed',String(i===current));const im=el('img');im.src=u.image.replace('characters/','characters/thumbs/');im.alt='';b.append(im);b.addEventListener('click',()=>select(i));b.addEventListener('keydown',e=>{const n={ArrowRight:1,ArrowLeft:-1}[e.key];if(!n)return;e.preventDefault();step(n,true);});return b;}));for(const g of document.querySelectorAll('.roster-groups button'))g.setAttribute('aria-pressed',String(+g.dataset.group===group));}
+ const portrait=u=>'assets/characters/anh-tai/'+u.id+'.webp';
+ function renderThumbs(){const box=q('#roster-thumbs');box.replaceChildren(...units.slice(group*8,group*8+8).map((u,k)=>{const i=group*8+k;const b=el('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-label',`${u.name}, ${u.type}`);b.setAttribute('aria-pressed',String(i===current));const im=el('img');im.src=portrait(u);im.alt='';b.append(im);b.addEventListener('click',()=>select(i));b.addEventListener('keydown',e=>{const n={ArrowRight:1,ArrowLeft:-1}[e.key];if(!n)return;e.preventDefault();step(n,true);});return b;}));for(const g of document.querySelectorAll('.roster-groups button'))g.setAttribute('aria-pressed',String(+g.dataset.group===group));}
  function select(i,focus){const u=units[i];if(!u)return;const newGroup=i<8?0:1;current=i;if(newGroup!==group||!q('#roster-thumbs').children.length){group=newGroup;renderThumbs();}
   for(const b of q('#roster-thumbs').children)b.setAttribute('aria-pressed',String(+b.dataset.i===i));
   const words=(shortNames[u.id]||u.name).split(' ');const a=words.shift(),b=words.join(' ');
@@ -17,7 +18,7 @@
   q('#roster-name').setAttribute('aria-label',u.name);
   q('#roster-quote').textContent=u.description;q('#roster-full').textContent=u.name;q('#roster-type').textContent=u.type;q('#roster-role').textContent=u.role;
   q('#roster-skills').replaceChildren(...u.skills.map(skillCard));
-  q('#roster-art').src=u.image;q('#roster-art').alt=`Tranh ${u.name}`;q('#roster-ghost').src=u.image;
+  q('#roster-art').src=u.image;q('#roster-art').alt=`Tranh ${u.name}`;q('#roster-ghost').src=portrait(u);
   q('#roster-cast-name').textContent=u.skills[2].name;q('#roster-cast').alt=`Diễn hoạt tuyệt chiêu ${u.skills[2].name} của ${u.name}, sprite gốc`;
   q('#roster-index').textContent=pad(i);
   root.classList.remove('is-swap');void root.offsetWidth;root.classList.add('is-swap');
