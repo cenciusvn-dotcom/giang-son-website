@@ -76,10 +76,7 @@ for(const b of document.querySelectorAll('[data-filter]'))b.addEventListener('cl
 $('#hero-trailer').addEventListener('click',()=>{const v=$('#main-video');v.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});v.play().catch(()=>v.focus());});
 fetch('content.json?v=vo-dai-60',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('content');return r.json();}).then(c=>{content=c;if($('#main-video').src!==safeURL(c.trailer.src))$('#main-video').src=safeURL(c.trailer.src);$('#main-video').poster=safeURL(c.trailer.poster);$('#trailer-title').textContent=c.trailer.title;renderGallery();renderNews();const slot=$('#facebook-slot');if(c.facebook&&/^https:\/\/(www\.)?(facebook\.com|fb\.com)\//i.test(c.facebook)){const a=node('a','btn red','Theo dõi trên Facebook');a.href=c.facebook;a.target='_blank';a.rel='noopener noreferrer';slot.append(a);}else{const p=node('span','facebook-pending','Facebook');p.append(node('small','','Sắp cập nhật'));slot.append(p);}}).catch(()=>{for(const id of ['#gallery','#news'])$(id).append(node('p','empty-state','Chưa tải được nội dung. Vui lòng tải lại trang.'));});
 
-const trailers = document.querySelectorAll('#main-video, #turn-video');
-trailers.forEach(video => video.addEventListener('play', () => {
-  for (const other of trailers) if (other !== video) other.pause();
-}));
+const trailers = document.querySelectorAll('#main-video');
 
 for (const button of document.querySelectorAll('.road-art button:first-child')) {
   button.addEventListener('click', () => {
@@ -90,12 +87,6 @@ for (const button of document.querySelectorAll('.road-art button:first-child')) 
     showDialog($('#image-dialog'));
   });
 }
-$('#play-turn').addEventListener('click', () => {
-  showDialog($('#turn-dialog'));
-  $('#turn-video').play().catch(() => $('#turn-video').focus());
-});
-$('#turn-dialog').addEventListener('close', () => $('#turn-video').pause());
-
 const music = $('#site-music');
 const musicButton = $('#music-toggle');
 music.volume = 0.6;
